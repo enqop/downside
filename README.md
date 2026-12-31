@@ -10,6 +10,15 @@ This is my 2019 project, [Extended Tic-Tac-Toe](public/2019), rebuilt from the i
 
 ## Play
 
+You need [Node.js](https://nodejs.org) 22 or newer.
+
+```
+git clone https://github.com/enqop/extended-tic-tac-toe
+cd extended-tic-tac-toe
+npm install
+npm run dev
+```
+
 - **Five opponents**, from the actual 2019 AI to one that has solved the game.
 - **A sealed guess.** Before each of your moves, the game writes down what it thinks you’ll do. After you move, the card turns over. It learns how you play as you go.
 - **A look back.** After each game, see your chances move by move, find where it turned, and play on from there.
@@ -47,6 +56,8 @@ cd engine && cargo run --release --bin rulesets -- 120
 
 ## The opponents
 
+![Four games in progress, one in each opponent’s colours: pink for Instinct, green for Foresight, yellow for Reader and black for Solved.](docs/opponents.png)
+
 | Opponent | How it plays |
 | --- | --- |
 | 2019 | My original minimax, ported with its bug. A branch that runs out of depth scores as a loss, so it believes every future it can’t see is a bad one. |
@@ -76,9 +87,6 @@ The network started with random weights and learned from 156,000 games against i
 - `src/reader.ts` is the model that guesses your next move.
 
 ```
-npm install
-npm run dev
-
 npm test               # rules, opponents, puzzles
 npm run test:engine    # the engine’s own tests, in Rust
 npm run test:browser   # plays the built game in Chrome
