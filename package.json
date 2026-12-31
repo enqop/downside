@@ -1,0 +1,30 @@
+{
+  "name": "downside",
+  "version": "1.0.0",
+  "description": "Tic-tac-toe where you choose which side is down.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run test/rules.test.ts",
+    "test:engine": "cd engine && cargo test --release",
+    "engine": "cd engine && cargo build --release --lib --target wasm32-unknown-unknown && cp target/wasm32-unknown-unknown/release/downside_engine.wasm ../src/data/engine.wasm",
+    "test:browser": "vite build && vitest run test/browser"
+  },
+  "dependencies": {
+    "@fontsource-variable/onest": "^6.0.2",
+    "@fontsource/concert-one": "^6.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
