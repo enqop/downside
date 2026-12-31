@@ -13,8 +13,8 @@ This is my 2019 project, [Extended Tic-Tac-Toe](public/2019), rebuilt from the i
 You need [Node.js](https://nodejs.org) 22 or newer.
 
 ```
-git clone https://github.com/enqop/extended-tic-tac-toe
-cd extended-tic-tac-toe
+git clone https://github.com/enqop/downside
+cd downside
 npm install
 npm run dev
 ```
