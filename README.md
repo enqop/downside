@@ -2,6 +2,8 @@
 
 Tic-tac-toe where you choose which side is down.
 
+**[Play it in your browser](https://enqop.com/downside/)**
+
 ![A tic-tac-toe position with no winning square. An X drops in from the right, every mark slides left, and three X’s line up on the diagonal.](docs/opening.gif)
 
 Drop your mark in from any side of the board, and every mark on it falls that way. Four in a row wins. The one restriction: you can’t tip the board straight back, so each drop also decides what your opponent isn’t allowed to do.
@@ -10,7 +12,7 @@ This is my 2019 project, [Extended Tic-Tac-Toe](public/2019), rebuilt from the i
 
 ## Play
 
-You need [Node.js](https://nodejs.org) 22 or newer.
+It’s live at [enqop.com/downside](https://enqop.com/downside/). To run it yourself, you need [Node.js](https://nodejs.org) 22 or newer.
 
 ```
 git clone https://github.com/enqop/downside
