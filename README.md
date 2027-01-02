@@ -2,7 +2,7 @@
 
 Tic-tac-toe where you choose which side is down.
 
-**[Play it in your browser](https://enqop.com/downside/)**
+**[Play it in your browser](https://enqop.github.io/downside/)**
 
 ![A tic-tac-toe position with no winning square. An X drops in from the right, every mark slides left, and three X’s line up on the diagonal.](docs/opening.gif)
 
@@ -12,7 +12,7 @@ This is my 2019 project, [Extended Tic-Tac-Toe](public/2019), rebuilt from the i
 
 ## Play
 
-It’s live at [enqop.com/downside](https://enqop.com/downside/). To run it yourself, you need [Node.js](https://nodejs.org) 22 or newer.
+It’s live at [enqop.github.io/downside](https://enqop.github.io/downside/). To run it yourself, you need [Node.js](https://nodejs.org) 22 or newer.
 
 ```
 git clone https://github.com/enqop/downside
